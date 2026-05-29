@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Agrinho 2026 - Agro forte, futuro sustentável: equilíbrio entre produção e meio ambiente">
+    <title>Agrinho 2026 - Agro Forte, Futuro Sustentável</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navegação Fixa -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <i class="fas fa-leaf"></i>
+                <span>Agrinho 2026</span>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#equilíbrio">Equilíbrio</a></li>
+                <li><a href="#soluções">Soluções</a></li>
+                <li><a href="#galeria">Galeria</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content fade-in">
+            <h1 class="hero-title">Agro Forte, Futuro Sustentável</h1>
+            <p class="hero-subtitle">Equilíbrio entre produção e meio ambiente</p>
+            <button class="btn btn-primary" onclick="document.getElementById('sobre').scrollIntoView({behavior: 'smooth'})">
+                Saiba Mais
+                <i class="fas fa-arrow-down"></i>
+            </button>
+        </div>
+        <div class="hero-background">
+            <div class="leaf-decoration leaf-1"></div>
+            <div class="leaf-decoration leaf-2"></div>
+            <div class="leaf-decoration leaf-3"></div>
+        </div>
+    </section>
+
+    <!-- Seção Sobre o Agrinho -->
+    <section id="sobre" class="section">
+        <div class="container">
+            <div class="section-header fade-in-on-scroll">
+                <h2>Sobre o Agrinho 2026</h2>
+                <div class="line-accent"></div>
+            </div>
+            
+            <div class="about-grid">
+                <div class="about-card fade-in-on-scroll">
+                    <div class="card-icon">
+                        <i class="fas fa-sprout"></i>
+                    </div>
+                    <h3>Crescimento Sustentável</h3>
+                    <p>Promovemos práticas agrícolas inovadoras que respeitam os ecossistemas e garantem a produção de alimentos de qualidade para as gerações futuras.</p>
+                </div>
+                
+                <div class="about-card fade-in-on-scroll">
+                    <div class="card-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Responsabilidade Ambiental</h3>
+                    <p>O Agrinho 2026 fortalece a educação e consciência sobre a importância de preservar nossos recursos naturais enquanto desenvolvemos a agricultura.</p>
+                </div>
+                
+                <div class="about-card fade-in-on-scroll">
+                    <div class="card-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Comunidade e Tecnologia</h3>
+                    <p>Conectamos produtores rurais, pesquisadores e inovadores em um movimento que busca soluções inteligentes para o agronegócio do futuro.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Equilíbrio -->
+    <section id="equilíbrio" class="section section-accent">
+        <div class="container">
+            <div class="section-header fade-in-on-scroll">
+                <h2>Equilíbrio entre Produção e Meio Ambiente</h2>
+                <div class="line-accent"></div>
+            </div>
+
+            <div class="balance-container">
+                <div class="balance-side fade-in-on-scroll">
+                    <div class="balance-icon">
+                        <i class="fas fa-tractor"></i>
+                    </div>
+                    <h3>Produção Agrícola</h3>
+                    <p>Aumento de produtividade e geração de renda para famílias rurais, utilizando tecnologias modernas e eficientes que minimizam o desperdício de recursos.</p>
+                    <ul class="balance-list">
+                        <li><i class="fas fa-check"></i> Tecnologias avançadas</li>
+                        <li><i class="fas fa-check"></i> Maior rentabilidade</li>
+                        <li><i class="fas fa-check"></i> Segurança alimentar</li>
+                    </ul>
+                </div>
+
+                <div class="balance-center fade-in-on-scroll">
+                    <div class="balance-scale">
+                        <i class="fas fa-scale-balanced"></i>
+                    </div>
+                    <h4>EQUILÍBRIO</h4>
+                </div>
+
+                <div class="balance-side fade-in-on-scroll">
+                    <div class="balance-icon">
+                        <i class="fas fa-tree"></i>
+                    </div>
+                    <h3>Preservação Ambiental</h3>
+                    <p>Conservação de biodiversidade, proteção de solos e recursos hídricos, redução de impactos ambientais e criação de sistemas agrícolas resilientes.</p>
+                    <ul class="balance-list">
+                        <li><i class="fas fa-check"></i> Biodiversidade protegida</li>
+                        <li><i class="fas fa-check"></i> Solos saudáveis</li>
+                        <li><i class="fas fa-check"></i> Clima estável</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Soluções e Ideias Inovadoras -->
+    <section id="soluções" class="section">
+        <div class="container">
+            <div class="section-header fade-in-on-scroll">
+                <h2>Soluções e Ideias Inovadoras</h2>
+                <div class="line-accent"></div>
+                <p class="section-subtitle">Descubra as melhores práticas e tecnologias sustentáveis para o agronegócio do futuro</p>
+            </div>
+
+            <div class="solutions-grid">
+                <div class="solution-card fade-in-on-scroll">
+                    <div class="solution-header">
+                        <i class="fas fa-water"></i>
+                        <h3>Irrigação Inteligente</h3>
+                    </div>
+                    <p>Sistemas de irrigação por gotejamento e sensores IoT que otimizam o uso da água, reduzindo desperdício em até 60% e aumentando a produtividade.</p>
+                    <div class="solution-tags">
+                        <span class="tag">Tecnologia</span>
+                        <span class="tag">Economia</span>
+                    </div>
+                </div>
+
+                <div class="solution-card fade-in-on-scroll">
+                    <div class="solution-header">
+                        <i class="fas fa-leaf"></i>
+                        <h3>Agricultura Orgânica</h3>
+                    </div>
+                    <p>Produção sem agrotóxicos, utilizando compostagem, rotação de culturas e controle biológico de pragas para alimentos mais saudáveis e sustentáveis.</p>
+                    <div class="solution-tags">
+                        <span class="tag">Saúde</span>
+                        <span class="tag">Natureza</span>
+                    </div>
+                </div>
+
+                <div class="solution-card fade-in-on-scroll">
+                    <div class="solution-header">
+                        <i class="fas fa-wind"></i>
+                        <h3>Energia Renovável</h3>
+                    </div>
+                    <p>Painéis solares e sistemas eólicos em propriedades rurais, gerando energia limpa e reduzindo custos operacionais da atividade agrícola.</p>
+                    <div class="solution-tags">
+                        <span class="tag">Energia</span>
+                        <span class="tag">Sustentabilidade</span>
+                    </div>
+                </div>
+
+                <div class="solution-card fade-in-on-scroll">
+                    <div class="solution-header">
+                        <i class="fas fa-brain"></i>
+                        <h3>Agricultura de Precisão</h3>
+                    </div>
+                    <p>Uso de drones, GPS e inteligência artificial para mapear o solo, diagnosticar doenças e otimizar a aplicação de insumos de forma precisa.</p>
+                    <div class="solution-tags">
+                        <span class="tag">IA</span>
+                        <span class="tag">Inovação</span>
+                    </div>
+                </div>
+
+                <div class="solution-card fade-in-on-scroll">
+                    <div class="solution-header">
+                        <i class="fas fa-recycle"></i>
+                        <h3>Economia Circular</h3>
+                    </div>
+                    <p>Aproveitamento de resíduos agrícolas para biocombustível, biofertilizante e outros produtos, eliminando desperdícios e gerando renda extra.</p>
+                    <div class="solution-tags">
+                        <span class="tag">Economia</span>
+                        <span class="tag">Resíduos</span>
+                    </div>
+                </div>
+
+                <div class="solution-card fade-in-on-scroll">
+                    <div class="solution-header">
+                        <i class="fas fa-seedling"></i>
+                        <h3>Reflorestamento</h3>
+                    </div>
+                    <p>Projetos de plantio de árvores nativas nas propriedades rurais, aumentando a cobertura florestal, capturando carbono e restaurando habitats.</p>
+                    <div class="solution-tags">
+                        <span class="tag">Clima</span>
+                        <span class="tag">Biodiversidade</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Galeria -->
+    <section id="galeria" class="section section-accent">
+        <div class="container">
+            <div class="section-header fade-in-on-scroll">
+                <h2>Galeria de Imagens</h2>
+                <div class="line-accent"></div>
+                <p class="section-subtitle">Inspire-se com projetos e iniciativas sustentáveis do Agrinho</p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item fade-in-on-scroll">
+                    <div class="gallery-image" style="background: linear-gradient(135deg, #89A74D 0%, #4E6F3A 100%);">
+                        <i class="fas fa-image"></i>
+                    </div>
+                    <h3>Campo Sustentável</h3>
+                </div>
+
+                <div class="gallery-item fade-in-on-scroll">
+                    <div class="gallery-image" style="background: linear-gradient(135deg, #A5BD4D 0%, #89A74D 100%);">
+                        <i class="fas fa-image"></i>
+                    </div>
+                    <h3>Tecnologia Rural</h3>
+                </div>
+
+                <div class="gallery-item fade-in-on-scroll">
+                    <div class="gallery-image" style="background: linear-gradient(135deg, #4E6F3A 0%, #89A74D 100%);">
+                        <i class="fas fa-image"></i>
+                    </div>
+                    <h3>Biodiversidade</h3>
+                </div>
+
+                <div class="gallery-item fade-in-on-scroll">
+                    <div class="gallery-image" style="background: linear-gradient(135deg, #89A74D 0%, #A5BD4D 100%);">
+                        <i class="fas fa-image"></i>
+                    </div>
+                    <h3>Produção Orgânica</h3>
+                </div>
+
+                <div class="gallery-item fade-in-on-scroll">
+                    <div class="gallery-image" style="background: linear-gradient(135deg, #A5BD4D 0%, #4E6F3A 100%);">
+                        <i class="fas fa-image"></i>
+                    </div>
+                    <h3>Energia Limpa</h3>
+                </div>
+
+                <div class="gallery-item fade-in-on-scroll">
+                    <div class="gallery-image" style="background: linear-gradient(135deg, #ECF4C3 0%, #89A74D 100%);">
+                        <i class="fas fa-image"></i>
+                    </div>
+                    <h3>Futuro Verde</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section fade-in-on-scroll">
+                    <h4>Agrinho 2026</h4>
+                    <p>Agro forte, futuro sustentável: equilíbrio entre produção e meio ambiente.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section fade-in-on-scroll">
+                    <h4>Navegação</h4>
+                    <ul>
+                        <li><a href="#home">Início</a></li>
+                        <li><a href="#sobre">Sobre</a></li>
+                        <li><a href="#equilíbrio">Equilíbrio</a></li>
+                        <li><a href="#soluções">Soluções</a></li>
+                        <li><a href="#galeria">Galeria</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section fade-in-on-scroll">
+                    <h4>Recursos</h4>
+                    <ul>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Downloads</a></li>
+                        <li><a href="#">Webinars</a></li>
+                        <li><a href="#">Documentos</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section fade-in-on-scroll">
+                    <h4 id="contato">Contato</h4>
+                    <p><i class="fas fa-envelope"></i> contato@agrinho2026.com.br</p>
+                    <p><i class="fas fa-phone"></i> (11) 3000-0000</p>
+                    <p><i class="fas fa-map-marker-alt"></i> São Paulo - SP, Brasil</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Agrinho. Todos os direitos reservados. | Desenvolvido com <i class="fas fa-leaf"></i> para um futuro sustentável.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
